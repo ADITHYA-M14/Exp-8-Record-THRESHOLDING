@@ -59,9 +59,9 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name: MIDHUN S** 
+**Name: ADITHYA M** 
 
-**Register No:212224230158** 
+**Register No:212224230008** 
 
 ## Output
 
@@ -82,7 +82,7 @@ else:
     plt.show()
 ```
 
-<img width="276" height="190" alt="image" src="https://github.com/user-attachments/assets/aea8e67a-dcca-4677-b5a5-4978b0a9de15" />
+<img width="245" height="168" alt="image" src="https://github.com/user-attachments/assets/70456ec7-e1a1-4392-96be-c2d183ca1a09" />
 
 
 
@@ -96,7 +96,7 @@ plt.title("Original Grayscale Image")
 plt.axis("off")
 plt.show()
 ```
-<img width="580" height="365" alt="image" src="https://github.com/user-attachments/assets/9952c445-41e0-4703-98a6-68fb0217fa48" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/a8121b25-f4cc-4a57-aa01-aa9946e02b55" />
 
 
 
@@ -112,7 +112,7 @@ plt.title("Global Thresholding")
 plt.axis("off")
 plt.show()
 ```
-<img width="311" height="203" alt="image" src="https://github.com/user-attachments/assets/8bba7eb9-b8a4-4c1c-afea-b6f85f5943e7" />
+<img width="245" height="168" alt="image" src="https://github.com/user-attachments/assets/eb8c90c9-e622-4b52-91be-3e8a4e1797a1" />
 
 
 ### Adaptive Thresholding
@@ -132,7 +132,8 @@ plt.title("Adaptive Thresholding")
 plt.axis("off")
 plt.show()
 ```
-<img width="286" height="198" alt="image" src="https://github.com/user-attachments/assets/b520f406-4994-4c46-aa0b-518160bb5166" />
+<img width="245" height="168" alt="image" src="https://github.com/user-attachments/assets/b5da5199-875c-47ce-88e4-240ab020f705" />
+
 
 
 
@@ -151,7 +152,8 @@ plt.title("Otsu's Thresholding")
 plt.axis("off")
 plt.show()
 ```
-<img width="280" height="198" alt="image" src="https://github.com/user-attachments/assets/98f4f3d3-4574-4687-812d-bb6c8a31e046" />
+<img width="245" height="168" alt="image" src="https://github.com/user-attachments/assets/f4b92c02-cc03-4e89-8386-1408253457be" />
+
 
 
 
